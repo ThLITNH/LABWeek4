@@ -1,0 +1,15 @@
+/workspaces/LABWeek4/Lab3TheoL/bin/Debug/net10.0/Lab3TheoL
+/workspaces/LABWeek4/Lab3TheoL/bin/Debug/net10.0/Lab3TheoL.deps.json
+/workspaces/LABWeek4/Lab3TheoL/bin/Debug/net10.0/Lab3TheoL.runtimeconfig.json
+/workspaces/LABWeek4/Lab3TheoL/bin/Debug/net10.0/Lab3TheoL.dll
+/workspaces/LABWeek4/Lab3TheoL/bin/Debug/net10.0/Lab3TheoL.pdb
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/Lab3TheoL.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/Lab3TheoL.AssemblyInfoInputs.cache
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/Lab3TheoL.AssemblyInfo.cs
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/Lab3TheoL.csproj.CoreCompileInputs.cache
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/Lab3TheoL.sourcelink.json
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/Lab3TheoL.dll
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/refint/Lab3TheoL.dll
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/Lab3TheoL.pdb
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/Lab3TheoL.genruntimeconfig.cache
+/workspaces/LABWeek4/Lab3TheoL/obj/Debug/net10.0/ref/Lab3TheoL.dll

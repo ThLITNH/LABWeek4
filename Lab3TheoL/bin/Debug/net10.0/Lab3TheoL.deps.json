@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Lab3TheoL/1.0.0": {
+        "runtime": {
+          "Lab3TheoL.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lab3TheoL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
